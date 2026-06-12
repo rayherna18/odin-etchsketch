@@ -1,0 +1,35 @@
+body {
+  background-color: white;
+}
+
+.grid-row {
+  display: flex;
+}
+
+.grid {
+  border: 2px solid black;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.grid-square {
+  width: 50px;
+  height: 50px;
+  border: 2px solid black;
+}
+
+.grid-square:hover {
+  background-color: black;
+}
+
+.menu {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.sketch-container {
+  display: flex;
+  justify-content: flex;
+  align-items: center;
+}
